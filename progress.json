@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:38:40.651Z",
+  "generated_at": "2026-12-29T09:41:33.507Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-29T09:38:34.019Z",
       "last_pushed_at": "2026-12-29T09:38:34.019Z"
+    },
+    "problem:941": {
+      "kind": "problem",
+      "id": "941",
+      "title": "Build Vocabulary from Token List",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/941",
+      "path": "problems/0941-build-vocabulary-from-token-list",
+      "first_solved_at": "2026-12-29T09:41:32.681Z",
+      "last_pushed_at": "2026-12-29T09:41:32.681Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
